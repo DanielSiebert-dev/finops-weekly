@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:itsvalue.com,2026:finops:feed</id>
+  <title>It's Value FinOps weekly</title>
+  <updated>2026-11-23T00:00:00Z</updated>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:d7eb1bb9b774d220:2026-W48</id>
+    <title>AWS WAF announces automated discovery and protection for LLM, MCP, and A2A endpoints using Amazon Bedrock Guardrails</title>
+    <link rel="alternate" href="https://aws.amazon.com/about-aws/whats-new/2026/11/waf-ai-endpoint-discovery-protection/"/>
+    <published>2026-11-23T00:00:00Z</published>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>Automated AI endpoint discovery and protection are now generally available, enabling you to discover language model (LLM), Model Context Protocol (MCP), and Agent2Agent (A2A) endpoints behind Amazon API Gateway, Application Load Balancers, and Amazon CloudFront across your AWS…</summary>
+    <category term="aws"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:5b61e0883c7d8f6a:2026-W48</id>
+    <title>Amazon Bedrock adds bedrock-runtime endpoint support for OpenAI Daybreak Red in AWS GovCloud (US)</title>
+    <link rel="alternate" href="https://aws.amazon.com/about-aws/whats-new/2026/11/gpt-daybreak-red-runtime-govcloud/"/>
+    <published>2026-11-23T00:00:00Z</published>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>Eligible customers can now access OpenAI’s specialized cybersecurity models Daybreak Red: GPT-5.6 Cyber through the bedrock-runtime endpoint on Amazon Bedrock in AWS GovCloud (US).</summary>
+    <category term="aws"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:db000387489dd7b4:2026-W48</id>
+    <title>Google is named a Leader in the 2026 Gartner Magic Quadrant for SIEM</title>
+    <link rel="alternate" href="https://cloud.google.com/blog/products/identity-security/google-is-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem"/>
+    <published>2026-11-23T00:00:00Z</published>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>Today, we are proud to announce that Gartner has recognized Google as a Leader in the 2026 Gartner® Magic Quadrant™ for Security Information and Event Management (SIEM). Among the 15 vendors evaluated this year, Google was positioned furthest on “Completeness of Vision.”</summary>
+    <category term="gcp"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:fdee012b42c64d10:2026-W48</id>
+    <title>[In preview] Public Preview: Cost controls for model and agent spending in Microsoft Foundry</title>
+    <link rel="alternate" href="https://azure.microsoft.com/en-us/updates?id=581323"/>
+    <published>2026-11-23T00:00:00Z</published>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>Within Microsoft Foundry, cost controls set a spending or token budget for a Foundry resource or project.</summary>
+    <category term="azure"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:934adf2840c55dc6:2026-W48</id>
+    <title>AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views</title>
+    <link rel="alternate" href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/"/>
+    <published>2026-11-23T00:00:00Z</published>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>AWS Glue 6.1 is now generally available. It runs your Spark pipelines faster and at lower cost, and adds built-in data lineage, usage tracking with system tables, and improves coverage of incremental refresh for Apache Iceberg materialized views.</summary>
+    <category term="aws"/>
+    <category term="score-3"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:bbe6960ce28561b7:2026-W48</id>
+    <title>Deploying agents safely in your enterprise</title>
+    <link rel="alternate" href="https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise"/>
+    <published>2026-11-23T00:00:00Z</published>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>For over 20 years, we have protected 4 billion users and 13 million organizations in Workspace, and critical enterprise and government systems on Google Cloud.</summary>
+    <category term="gcp"/>
+    <category term="score-3"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:d4a91027c4bdbc18:2026-W48</id>
+    <title>Enabling zero trust: ALLEN’s move to Chrome Enterprise Premium</title>
+    <link rel="alternate" href="https://cloud.google.com/blog/products/chrome-enterprise/enabling-zero-trust-allens-move-to-chrome-enterprise-premium"/>
+    <published>2026-11-23T00:00:00Z</published>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>Rishabh ChhajerVice President – IT &amp; Cybersecurity, ALLEN Career Institute Pvt. Ltd. Chrome Enterprise PremiumAdd advanced security protections on top of streamlined management with Chrome Enterprise Premium.</summary>
+    <category term="gcp"/>
+    <category term="score-3"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:5fc03924c4947cbf:2026-W48</id>
+    <title>[In preview] Public Preview: ECMP Nexthop</title>
+    <link rel="alternate" href="https://azure.microsoft.com/en-us/updates?id=582326"/>
+    <published>2026-11-23T00:00:00Z</published>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>Equal-Cost Multi-Path (ECMP) routing for Azure Virtual Network is now available in public preview, enabling customers to distribute traffic across multiple network appliances using a single user-defined route (UDR).</summary>
+    <category term="azure"/>
+    <category term="score-3"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:selection:2026-W48</id>
+    <title>Week 2026-W48 selection</title>
+    <link rel="alternate" href="tag:itsvalue.com,2026:finops:selection:2026-W48"/>
+    <published>2026-11-23T00:00:00Z</published>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>Pack B with_note
+vendor share (azure 2 of 4)</summary>
+    <category term="selection"/>
+    <category term="with_note"/>
+  </entry>
+</feed>
