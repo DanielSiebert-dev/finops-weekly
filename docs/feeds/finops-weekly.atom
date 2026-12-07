@@ -2,7 +2,87 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:itsvalue.com,2026:finops:feed</id>
   <title>It's Value FinOps weekly</title>
-  <updated>2026-11-23T00:00:00Z</updated>
+  <updated>2026-11-30T00:00:00Z</updated>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:c23ff35d04bdb491:2026-W49</id>
+    <title>AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers</title>
+    <link rel="alternate" href="https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"/>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>AWS AI Factories now offer Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers.</summary>
+    <category term="aws"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:0af60ad52fe9c948:2026-W49</id>
+    <title>AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture</title>
+    <link rel="alternate" href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/"/>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements, without separate tools or setup.</summary>
+    <category term="aws"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:c03fb40cdadba04e:2026-W49</id>
+    <title>AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization</title>
+    <link rel="alternate" href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/"/>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions and runs recurring cost reports for FinOps and finance teams. You can now set up one agent for your whole AWS Organization from your management account or a delegated administrator account.</summary>
+    <category term="aws"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:0a1e204eba1eefb0:2026-W49</id>
+    <title>Add knowledge graphs to your context layer in Gemini with the Neo4j Agent</title>
+    <link rel="alternate" href="https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent"/>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>Dr. Gemini today With Gemini, you can bring third-party agents from leading enterprise applications into one place and use them together to answer complex questions. But those agents don't know how the entities in one system relate to the entities in another.</summary>
+    <category term="gcp"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:afd512cf0bfde28b:2026-W49</id>
+    <title>AI training and KV Cache inference on GKE with Managed Lustre</title>
+    <link rel="alternate" href="https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre"/>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>As enterprise AI usage evolves from isolated model experiments to massive multi-node training runs and long-context agentic inference, the primary bottleneck shifts from raw compute to intensive data movement.</summary>
+    <category term="gcp"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:0253415558088b65:2026-W49</id>
+    <title>When You Can't Cancel the GPU Reservations, Put Them to Work</title>
+    <link rel="alternate" href="https://www.finops.org/insights/put-ai-gpu-reservations-to-work/"/>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>GPU reservations come with CPU and memory that workloads often leave idle. Instead of lobbying to cancel reservations the business wouldn’t give up, one FinOps team made that idle capacity free for other internal AI workloads.</summary>
+    <category term="foundation"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:309f2a561ce3e558:2026-W49</id>
+    <title>How state health agencies can tackle complex workflows with Gemini</title>
+    <link rel="alternate" href="https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini"/>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>Google Public Sector LinkedInFollow us for more on AI and public sector innovation Walk into any state capital today, and you will hear buzz about what’s possible in the agentic era.</summary>
+    <category term="gcp"/>
+    <category term="score-3"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:selection:2026-W49</id>
+    <title>Week 2026-W49 selection</title>
+    <link rel="alternate" href="tag:itsvalue.com,2026:finops:selection:2026-W49"/>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>Pack B sent</summary>
+    <category term="selection"/>
+    <category term="sent"/>
+  </entry>
   <entry>
     <id>tag:itsvalue.com,2026:finops:d7eb1bb9b774d220:2026-W48</id>
     <title>AWS WAF announces automated discovery and protection for LLM, MCP, and A2A endpoints using Amazon Bedrock Guardrails</title>
