@@ -2,7 +2,137 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:itsvalue.com,2026:finops:feed</id>
   <title>It's Value FinOps weekly</title>
-  <updated>2026-11-30T00:00:00Z</updated>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:a6db34eda3c50d98:2026-W50</id>
+    <title>AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API</title>
+    <link rel="alternate" href="https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/"/>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API.</summary>
+    <category term="aws"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:8f9e7f6da2fd47b3:2026-W50</id>
+    <title>Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications</title>
+    <link rel="alternate" href="https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/"/>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>A durable foundation for the workloads enterprises run today and the AI applications and agents they are building next. For years, Azure Storage has been the file system of Azure, the world’s computer.</summary>
+    <category term="azure"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:fd0984091e258919:2026-W50</id>
+    <title>A reference architecture for live multimodal agents</title>
+    <link rel="alternate" href="https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents"/>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>Live audio and video agents are quickly becoming the front door to enterprise AI. Industry leaders are already prototyping live agents for customer service, financial advice, ecommerce, and troubleshooting.</summary>
+    <category term="gcp"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:30be5b3ba0db0a03:2026-W50</id>
+    <title>Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan</title>
+    <link rel="alternate" href="https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/"/>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Customers in Asia Pacific (Tokyo) and Asia Pacific (Osaka) can now use Claude Sonnet 5.5 while keeping inference processing within Japan.</summary>
+    <category term="aws"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:f71683ed1b61445f:2026-W50</id>
+    <title>Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding</title>
+    <link rel="alternate" href="https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding"/>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>Amanda Fitch Developer Relations Research Engineer Co-authors:Jason Davenport, Engineering ManagerWei Hsia, Developer Relations Research Engineer Give an autonomous coding agent a spec and go do something else. Come back later and the job looks done.</summary>
+    <category term="gcp"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:8da0b115e9a44029:2026-W50</id>
+    <title>BigQuery fluid scaling</title>
+    <link rel="alternate" href="https://cloud.google.com/blog/products/data-analytics/bigquery-fluid-scaling"/>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>From day one, we built BigQuery to deliver serverless analytics that scales from a single query on a few megabytes of data to multi-petabyte enterprise workloads with thousands of users, without re-architecting your platform, sizing clusters, or managing underlying…</summary>
+    <category term="gcp"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:32b6158fda7c9506:2026-W50</id>
+    <title>Introducing FOCUS 1.5: AI Model Billing, Requester Attribution, and a Price Catalog Preview</title>
+    <link rel="alternate" href="https://www.finops.org/insights/introducing-focus-1-5/"/>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>In FOCUS 1.5, FinOps Practitioners can see AI spend by model and token type, tie costs to the identity that made each request, and see shared platform costs split by the provider services that consumed them.</summary>
+    <category term="foundation"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:6b163696c81dea71:2026-W50</id>
+    <title>Introducing the new Amazon Bedrock console</title>
+    <link rel="alternate" href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/"/>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>Fast, low cost frontier open weight model for agentic work Register free for 60+ top sessions and live Q&amp;A on December 15 AWS Greenlight keeps agents within bounds and on task Let agents understand how your business works with AWS Context Stream keynotes and sessions on demand…</summary>
+    <category term="aws"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:91b785aab1db8f55:2026-W50</id>
+    <title>OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock</title>
+    <link rel="alternate" href="https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/"/>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock.</summary>
+    <category term="aws"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:9f72424e07da4c0a:2026-W50</id>
+    <title>Practical steps to harden your cloud against machine-speed account takeover</title>
+    <link rel="alternate" href="https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover"/>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>Get original CISO insights in your inboxThe latest on security from Google Cloud's Office of the CISO, twice a month. Autonomous systems are changing threat economics and reshaping cloud defense.</summary>
+    <category term="gcp"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:32a30d193047d39f:2026-W50</id>
+    <title>Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint</title>
+    <link rel="alternate" href="https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/"/>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock. Web Search on Amazon Bedrock already works with the bedrock-mantle endpoint.</summary>
+    <category term="aws"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:751fdb747bbe39b3:2026-W50</id>
+    <title>How Thales builds attack stories with BigQuery Graph and Gemini</title>
+    <link rel="alternate" href="https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini"/>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>Gemini today Security teams across organizations today don't lack data—they're overwhelmed by it. They are usually buried in alerts. Every detection tool generates isolated warnings, and AI-driven traffic is accelerating signal volume faster than analysts can triage.</summary>
+    <category term="gcp"/>
+    <category term="score-3"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:selection:2026-W50</id>
+    <title>Week 2026-W50 selection</title>
+    <link rel="alternate" href="tag:itsvalue.com,2026:finops:selection:2026-W50"/>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>Pack B sent</summary>
+    <category term="selection"/>
+    <category term="sent"/>
+  </entry>
   <entry>
     <id>tag:itsvalue.com,2026:finops:c23ff35d04bdb491:2026-W49</id>
     <title>AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers</title>
