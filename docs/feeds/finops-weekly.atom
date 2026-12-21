@@ -2,7 +2,137 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:itsvalue.com,2026:finops:feed</id>
   <title>It's Value FinOps weekly</title>
-  <updated>2026-12-07T00:00:00Z</updated>
+  <updated>2026-12-14T00:00:00Z</updated>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:b9ccc82edf434c20:2026-W51</id>
+    <title>88 top how-to guides for Google Cloud</title>
+    <link rel="alternate" href="https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise"/>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there.</summary>
+    <category term="gcp"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:d94f009050302e29:2026-W51</id>
+    <title>AWS Cost Categories now supports Amazon Bedrock product attributes</title>
+    <link rel="alternate" href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/"/>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>AWS Cost Categories now supports Amazon Bedrock product attributes in cost category rules, so you can assign Bedrock costs by model, model provider, inference type, and feature.</summary>
+    <category term="aws"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:a772e299b97b2800:2026-W51</id>
+    <title>Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)</title>
+    <link rel="alternate" href="https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/"/>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>Amazon Bedrock now adds in-region inference support for Claude Opus 5.5 in the Asia Pacific (Seoul) Region.</summary>
+    <category term="aws"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:357692c778c018cd:2026-W51</id>
+    <title>Amazon Bedrock adds Claude Sonnet 5.5 and Claude Haiku 5.5 in-region support in the UK (London)</title>
+    <link rel="alternate" href="https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/"/>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>Amazon Bedrock now adds in-region inference support for Claude Sonnet 5.5 and Claude Haiku 5.5 in the UK (London) Region.</summary>
+    <category term="aws"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:cdd584ef25dd40da:2026-W51</id>
+    <title>Fix production issues faster with real-time agent evaluation</title>
+    <link rel="alternate" href="https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation"/>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>Ankul JainForward Deployed Engineer, AI, Google Cloud Consulting Deploying a conversational agent is only part of preparing it for production.</summary>
+    <category term="gcp"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:b607277ab3797470:2026-W51</id>
+    <title>Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale</title>
+    <link rel="alternate" href="https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/"/>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>The first large AI models were measured in a few billion parameters. Today’s frontier models reach hundreds of billions, and the next generation is heading toward trillions.</summary>
+    <category term="azure"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:54c0130a11713aee:2026-W51</id>
+    <title>Cut AI coding agent token costs with code graphs on Spanner</title>
+    <link rel="alternate" href="https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"/>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>As AI coding agents become more central to software development, enterprise teams scaling them across large codebases face rising token costs. AI agents aren’t always spending tokens to do valuable work.</summary>
+    <category term="gcp"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:1969ed0d66666476:2026-W51</id>
+    <title>The path from AI spend to AI value runs through your infrastructure</title>
+    <link rel="alternate" href="https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/"/>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>At Microsoft Ignite 2026, Satya Nadella put a finance question at the center of the AI conversation. As AI scales, he said, “every organization needs a clear line between what it spends and the value AI creates.”</summary>
+    <category term="azure"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:1717f5d65554f438:2026-W51</id>
+    <title>The year in Google Cloud — 2026</title>
+    <link rel="alternate" href="https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026"/>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January.</summary>
+    <category term="gcp"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:e4bf2dc90354628b:2026-W51</id>
+    <title>How 10 cybersecurity startups are turning autonomous defense into a growth engine</title>
+    <link rel="alternate" href="https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine"/>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>In modern business, speed is the ultimate differentiator. Across every sector, organizations are rapidly adopting agents, workflows, and dynamic cloud architectures to outpace competition.</summary>
+    <category term="gcp"/>
+    <category term="score-3"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:e50b7973cc9a773b:2026-W51</id>
+    <title>Interoperability and choice in the agentic era</title>
+    <link rel="alternate" href="https://cloud.google.com/blog/topics/public-sector/interoperability-and-choice-in-the-agentic-era"/>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>Jeff BrownStrategic Business Executive, Google Cloud Public sector IT leaders face a familiar pitfall: feeling locked into massive, complex software bundles.</summary>
+    <category term="gcp"/>
+    <category term="score-3"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:d8f37a1210c49192:2026-W51</id>
+    <title>Microsoft and Intel: Digital sovereignty from silicon to cloud</title>
+    <link rel="alternate" href="https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/"/>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>For years, digital sovereignty was largely a question of geography: where does the data live? AI has widened that question.</summary>
+    <category term="azure"/>
+    <category term="score-3"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:selection:2026-W51</id>
+    <title>Week 2026-W51 selection</title>
+    <link rel="alternate" href="tag:itsvalue.com,2026:finops:selection:2026-W51"/>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>Pack B sent</summary>
+    <category term="selection"/>
+    <category term="sent"/>
+  </entry>
   <entry>
     <id>tag:itsvalue.com,2026:finops:a6db34eda3c50d98:2026-W50</id>
     <title>AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API</title>
