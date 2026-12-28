@@ -2,7 +2,79 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:itsvalue.com,2026:finops:feed</id>
   <title>It's Value FinOps weekly</title>
-  <updated>2026-12-14T00:00:00Z</updated>
+  <updated>2026-12-21T00:00:00Z</updated>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:8602be9876a861bd:2026-W52</id>
+    <title>Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference</title>
+    <link rel="alternate" href="https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/"/>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>We're excited to announce that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic cross-Region inference.</summary>
+    <category term="aws"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:9cb4c76707996db4:2026-W52</id>
+    <title>Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock</title>
+    <link rel="alternate" href="https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/"/>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock. GPT-6.2 Cyber is a part of Daybreak, the cyber defense initiative from OpenAI that gives defenders governed access to frontier AI for cybersecurity work.</summary>
+    <category term="aws"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:4c124bb0982693fb:2026-W52</id>
+    <title>Announcing GPT-Ada and GPT-6.3 Astra in Microsoft Foundry</title>
+    <link rel="alternate" href="https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/"/>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Today, OpenAI’s GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers.</summary>
+    <category term="azure"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:3c33f2b9afafb96a:2026-W52</id>
+    <title>OpenAI Voyager program is now available to AWS customers in gated preview</title>
+    <link rel="alternate" href="https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/"/>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Starting today, the Voyager program from OpenAI is available to AWS customers in gated preview.</summary>
+    <category term="aws"/>
+    <category term="score-4"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:4ee3d2c2231b6363:2026-W52</id>
+    <title>AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager</title>
+    <link rel="alternate" href="https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/"/>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>AWS Deadline Cloud now tracks worker compute costs that accrue outside of job sessions, including worker startup, shutdown, and idle time between sessions.</summary>
+    <category term="aws"/>
+    <category term="score-3"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:ee4af56c6ace0a06:2026-W52</id>
+    <title>Cloud CISO Perspectives: 3 cloud security lessons from 2026</title>
+    <link rel="alternate" href="https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026"/>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Get original CISO insights in your inboxThe latest on security from Google Cloud's Office of the CISO, twice a month. Welcome to the second Cloud CISO Perspectives for December 2026.</summary>
+    <category term="gcp"/>
+    <category term="score-3"/>
+  </entry>
+  <entry>
+    <id>tag:itsvalue.com,2026:finops:selection:2026-W52</id>
+    <title>Week 2026-W52 selection</title>
+    <link rel="alternate" href="tag:itsvalue.com,2026:finops:selection:2026-W52"/>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Pack B held
+2 stories (need 3)
+Announcing GPT-Ada and GPT-6.3 Astra in Microsoft Foundry (azure, score 4): no finops effect</summary>
+    <category term="selection"/>
+    <category term="held"/>
+  </entry>
   <entry>
     <id>tag:itsvalue.com,2026:finops:b9ccc82edf434c20:2026-W51</id>
     <title>88 top how-to guides for Google Cloud</title>
